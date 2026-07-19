@@ -9,7 +9,7 @@ module.exports = defineConfig({
   use: {
     headless: true, // Run tests without opening a visible browser window
     launchOptions: {
-      slowMo: 50, // Slow down operations to see them more clearly if needed
+      slowMo: 3000, // Slow down operations to see them more clearly if needed
     },
   },
 });
